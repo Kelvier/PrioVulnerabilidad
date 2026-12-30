@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<NessusClientData_v2><Report name="Laboratorio aislado">
+<ReportHost name="192.168.56.10"><ReportItem port="80" protocol="tcp" severity="3" pluginName="Apache Log4j Remote Code Execution"><cve>CVE-2021-44228</cve><cvss3_base_score>10.0</cvss3_base_score><synopsis>Instalación vulnerable de Log4j detectada en el servicio web.</synopsis></ReportItem>
+<ReportItem port="445" protocol="tcp" severity="3" pluginName="SMB Remote Code Execution"><cve>CVE-2017-0144</cve><cvss3_base_score>8.1</cvss3_base_score><synopsis>Servicio SMB potencialmente vulnerable; validar versión y parche.</synopsis></ReportItem>
+<ReportItem port="22" protocol="tcp" severity="2" pluginName="OpenSSH issue"><cve>CVE-2023-38408</cve><cvss3_base_score>9.8</cvss3_base_score><synopsis>Hallazgo de laboratorio; confirmar condiciones de explotación.</synopsis></ReportItem></ReportHost>
+<ReportHost name="192.168.56.20"><ReportItem port="8080" protocol="tcp" severity="2" pluginName="Web library"><cve>CVE-2023-4863</cve><cvss3_base_score>8.8</cvss3_base_score><synopsis>Componente web requiere revisión de versión.</synopsis></ReportItem>
+<ReportItem port="3389" protocol="tcp" severity="2" pluginName="RDP issue"><cve>CVE-2022-30190</cve><cvss3_base_score>7.8</cvss3_base_score><synopsis>Revisar el componente y la exposición del servicio.</synopsis></ReportItem></ReportHost></Report></NessusClientData_v2>
