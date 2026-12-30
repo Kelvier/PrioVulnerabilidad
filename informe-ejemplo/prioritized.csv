@@ -1,0 +1,12 @@
+﻿prioridad,host,activo,hallazgo,CVE,CVSS,KEV,EPSS,score,motivo
+
+1,192.168.56.10,Servidor web de laboratorio,Apache Log4j Remote Code Execution,CVE-2021-44228,10.0,True,0.970000,99.25,CISA KEV: explotación observada; EPSS 97.0%; CVSS 10.0; activo expuesto a internet; activo de importancia alta/crítica
+
+2,192.168.56.10,Servidor web de laboratorio,SMB Remote Code Execution,CVE-2017-0144,8.1,True,0.720000,84.45,CISA KEV: explotación observada; EPSS 72.0%; CVSS 8.1; activo expuesto a internet; activo de importancia alta/crítica
+
+3,192.168.56.20,PC de pruebas,Web library,CVE-2023-4863,8.8,True,0.350000,68.35,CISA KEV: explotación observada; EPSS 35.0%; CVSS 8.8
+
+4,192.168.56.10,Servidor web de laboratorio,OpenSSH issue,CVE-2023-38408,9.8,False,0.190000,58.85,EPSS 19.0%; CVSS 9.8; activo expuesto a internet; activo de importancia alta/crítica
+
+5,192.168.56.20,PC de pruebas,RDP issue,CVE-2022-30190,7.8,False,0.120000,38.1,EPSS 12.0%; CVSS 7.8
+
